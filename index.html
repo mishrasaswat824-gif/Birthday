@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160d25">
+  <title>Happy Birthday, Aditi!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div id="particles" aria-hidden="true"></div>
+
+  <audio id="birthdaySong" src="birthday-song.mp3" loop preload="metadata"></audio>
+  <button id="soundButton" class="sound-button" type="button" aria-pressed="false">♫ Play Music</button>
+
+  <main>
+    <section class="hero section visible" id="home">
+      <p class="subtitle">A LITTLE BIRTHDAY SURPRISE</p>
+      <h1>Happy Birthday</h1>
+      <h2 class="birthday-name">Aditi</h2>
+      <p class="hero-text">
+        Today is a celebration of you. May your day be filled with laughter,
+        lovely surprises and moments worth remembering.
+      </p>
+      <button id="startButton" class="main-button" type="button">Open Your Birthday Surprise ✨</button>
+      <p class="tiny-note">A simple wish, sent with respect and good intentions.</p>
+    </section>
+
+    <section class="section cake-section" id="cakeSection">
+      <p class="subtitle">A MOMENT TO MAKE A WISH</p>
+      <h2>A Little Birthday Cake</h2>
+      <div class="cake-container" role="img" aria-label="A birthday cake with three lit candles">
+        <div class="candles">
+          <div class="candle"><div class="flame"></div><div class="candle-stick"></div><div class="smoke"></div></div>
+          <div class="candle"><div class="flame"></div><div class="candle-stick"></div><div class="smoke"></div></div>
+          <div class="candle"><div class="flame"></div><div class="candle-stick"></div><div class="smoke"></div></div>
+        </div>
+        <div class="cake">
+          <div class="cake-top"></div>
+          <div class="cake-layer"></div>
+          <div class="cake-bottom"></div>
+        </div>
+      </div>
+      <button id="blowButton" class="main-button" type="button">Make a Wish 🕯️</button>
+      <p id="wishText" class="wish-text" aria-live="polite">Close your eyes, make a wish and let the good things begin.</p>
+    </section>
+
+    <canvas id="fireworks" aria-hidden="true"></canvas>
+
+    <section class="section message-section" id="message">
+      <p class="subtitle">A BIRTHDAY NOTE</p>
+      <h2>For Aditi</h2>
+      <article class="letter-card">
+        <p class="salutation">Dear Aditi,</p>
+        <p>Wishing you a very Happy Birthday! 🎂 I hope your special day brings you plenty of happiness, laughter and beautiful memories.</p>
+        <p>May the year ahead bring you success in everything you pursue, good health, peace of mind and many reasons to smile.</p>
+        <p>Keep learning, keep growing and keep shining in your own way. Have a wonderful day and an amazing year ahead.</p>
+        <p>Take care, and once again, happy birthday!</p>
+        <p class="signature">With best wishes ♡</p>
+      </article>
+    </section>
+
+    <section class="section finale" id="finale">
+      <p class="subtitle">WISHING YOU THE VERY BEST</p>
+      <h1>Happy Birthday, Aditi! 🎉</h1>
+      <p>May good things find you today and throughout the year ahead.</p>
+      <button id="fireworksButton" class="main-button" type="button">Celebrate Again 🎆</button>
+      <p class="tiny-note closing-note">No reply needed — just a birthday wish.</p>
+    </section>
+  </main>
+</body>
+</html>
